@@ -34,7 +34,7 @@ Sebelum memulai, pastikan sistem Anda telah terpasang:
 Letakkan folder project di dalam direktori server lokal Anda (misal: `C:\laragon\www\` atau `C:\xampp\htdocs\`). Buka terminal/CMD di dalam folder project.
 
 **2. Install Dependensi**
-```bash
+bash
 composer install
 
 3. Konfigurasi Environment
